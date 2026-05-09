@@ -1,0 +1,30 @@
+<resources>
+
+    <string name="app_name">زبان آموز هوشمند</string>
+    <string name="app_widget_name">زبان آموز هوشمند</string>
+
+    <string name="slide_setting">تنظیمات</string>
+    <string name="action_settings">تنضیمات</string>
+
+    <string name="slide_help">راهنما</string>
+    <string name="slide_about_us">درباره ما</string>
+    <string name="slide_share">ارسال برنامه</string>
+
+    <string name="slide_share_message_toast">فایل نصب برنامه را از طریق بلوتوث ، ایمیل یا غیره، برای دوستانتان بفرستید.</string>
+    <string name="start_new_topic">شروع مبحث جدید</string>
+    <string name="edu_managment">مدیریت آموزش</string>
+    <string name="all_sub_field">همه زیرحوزه ها</string>
+    <string name="no_sub_field_exist">غیر فعال</string>
+    <string name="no_sub_field_exist_des">شما هنوز مبحثی را آغاز نکرده اید.</string>
+    <string name="no_word_exist_des">لغات این بخش تمام شد.</string>
+
+    <string name="btn1_exam">به خوبی بلدم.</string>
+    <string name="btn2_exam">مرور مورد نیاز است.</string>
+    <string name="btn3_exam">تقریبا بلدم.</string>
+    <string name="btn4_exam">جدید است.</string>
+
+    <string name="mode_review">یادآوری</string>
+    <string name="mode_litner">لایتنر</string>
+    <string name="title_activity_subfield_selection">انتخاب زیرحوزه</string>
+
+</resources>

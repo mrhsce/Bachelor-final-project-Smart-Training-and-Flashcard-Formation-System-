@@ -1,0 +1,90 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- *************************************** Btn Style ************************************* -->
+
+    <style name="iransharpBtn" parent="@android:style/Widget.Button">
+        <item name="font">fonts/iransharp/iransans3.ttf</item>
+    </style>
+
+    <style name="btnSize0_iransharp" parent="iransharpBtn">
+        <item name="android:textSize">@dimen/textSize0</item>
+    </style>
+
+    <style name="btnSize1_iransharp" parent="iransharpBtn">
+        <item name="android:textSize">@dimen/textSize1</item>
+    </style>
+
+    <style name="btnSize2_iransharp" parent="iransharpBtn">
+        <item name="android:textSize">@dimen/textSize2</item>
+    </style>
+
+    <style name="btnSize3_iransharp" parent="iransharpBtn">
+        <item name="android:textSize">@dimen/textSize3</item>
+    </style>
+
+    <style name="btnSize4_iransharp" parent="iransharpBtn">
+        <item name="android:textSize">@dimen/textSize4</item>
+    </style>
+
+
+    <!-- *************************************** Text Style ************************************ -->
+
+    <style name="iransharpText" parent="@android:style/Widget.TextView">
+        <item name="font">fonts/iransharp/iransans3.ttf</item>
+        <item name="android:paddingRight">25dp</item>
+        <item name="android:gravity">right|center_vertical</item>
+
+    </style>
+
+
+    <style name="textSize0_iransharp" parent="iransharpText">
+        <item name="android:textSize">@dimen/textSize0</item>
+    </style>
+
+    <style name="textSize1_iransharp" parent="iransharpText">
+        <item name="android:textSize">@dimen/textSize1</item>
+    </style>
+
+    <style name="textSize2_iransharp" parent="iransharpText">
+        <item name="android:textSize">@dimen/textSize2</item>
+    </style>
+
+    <style name="textSize3_iransharp" parent="iransharpText">
+        <item name="android:textSize">@dimen/textSize3</item>
+    </style>
+
+    <style name="textSize4_iransharp" parent="iransharpText">
+        <item name="android:textSize">@dimen/textSize4</item>
+    </style>
+
+
+    <!-- *************************************** App Theme ************************************ -->
+
+    <style name="parent" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:colorPrimary" tools:targetApi="21">@color/colorPrimary</item>
+        <item name="android:colorPrimaryDark" tools:targetApi="21">@color/colorPrimaryDark</item>
+        <item name="android:statusBarColor" tools:targetApi="21">@color/colorPrimaryDark</item>
+        <item name="android:colorAccent" tools:targetApi="21">@color/colorAccent</item>
+    </style>
+
+
+    <style name="AppTheme" parent="parent">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+
+    <style name="appBarTheme" parent="ThemeOverlay.AppCompat.Dark.ActionBar">
+
+    </style>
+
+    <style name="popupTheme" parent="ThemeOverlay.AppCompat.Light">
+
+    </style>
+
+    <style name="AppTheme.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="AppTheme.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+
+
+</resources>

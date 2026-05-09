@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:minHeight="?attr/actionBarSize"
+    android:background="?attr/colorPrimary"
+    android:theme="@style/appBarTheme"
+    android:paddingLeft="10dp"
+    android:paddingRight="10dp"
+    android:orientation="horizontal"
+    android:layout_height="wrap_content">
+
+    <com.iust.staf.helper.UI.widgets.MyTextView
+        style="@style/textSize4_iransharp"
+        android:text="لام"
+        android:id="@+id/toolbar_title"
+        android:layout_width="0dp"
+        android:textColor="#ffffff"
+        android:layout_weight="1"
+        android:layout_height="match_parent" />
+
+    <ImageView
+        android:id="@+id/back"
+        android:layout_weight="0"
+        android:layout_gravity="center_vertical"
+        android:src="@drawable/icon_back"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:layout_height="25dp"
+        android:layout_width="25dp" />
+
+
+</LinearLayout>

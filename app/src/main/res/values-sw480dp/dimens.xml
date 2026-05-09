@@ -1,0 +1,12 @@
+<resources>
+    <!-- Default screen margins, per the Android Design guidelines. -->
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="textSize0">12sp</dimen>
+    <dimen name="textSize1">14sp</dimen>
+    <dimen name="textSize2">16sp</dimen>
+    <dimen name="textSize3">18sp</dimen>
+    <dimen name="textSize4">20sp</dimen>
+
+
+    <dimen name="slider">350dp</dimen>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.iust.staf.helper.UI.widgets.MyLinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:orientation="horizontal"
+    android:layout_height="48dp">
+
+    <com.iust.staf.helper.UI.widgets.MyTextView
+        android:paddingStart="10dp"
+        android:paddingLeft="10dp"
+        style="@style/textSize3_iransharp"
+        android:gravity="center|right"
+        android:textColor="@color/text_color"
+        android:id="@+id/title"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="match_parent" />
+
+
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/icon"
+        android:layout_width="wrap_content"
+        android:layout_weight="0"
+        android:layout_height="35dp"
+        android:src="@drawable/ic_settings_black_36dp"/>
+
+</com.iust.staf.helper.UI.widgets.MyLinearLayout>

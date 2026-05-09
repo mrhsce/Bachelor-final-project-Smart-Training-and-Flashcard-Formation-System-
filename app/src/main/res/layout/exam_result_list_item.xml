@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingBottom="@dimen/activity_vertical_margin"
+    android:paddingLeft="@dimen/activity_horizontal_margin"
+    android:paddingRight="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin">
+
+
+    <com.iust.staf.helper.UI.widgets.MyTextView
+        android:text="23/5/73"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:id="@+id/dateTextView" />
+
+    <com.iust.staf.helper.UI.widgets.MyTextView
+        android:text="50%"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="25dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentEnd="true"
+        android:id="@+id/percentageTextView" />
+
+    <com.iust.staf.helper.UI.widgets.MyTextView
+        android:text="Engineering"
+        android:textSize="17dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/fieldTextView" />
+
+    <com.iust.staf.helper.UI.widgets.MyTextView
+        android:text="Computer science"
+        android:textSize="15dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/fieldTextView"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/subfieldTextView" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_below="@id/subfieldTextView">
+
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true">
+
+            <com.iust.staf.helper.UI.widgets.MyTextView
+                android:text="First selection count: "
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/firstSelectionCountTextView" />
+
+            <com.iust.staf.helper.UI.widgets.MyTextView
+                android:text="Second selection count: "
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/secondSelectionCountTextView" />
+
+            <com.iust.staf.helper.UI.widgets.MyTextView
+                android:text="Third selection count: "
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/thirdSelectionCountTextView" />
+
+            <com.iust.staf.helper.UI.widgets.MyTextView
+                android:text="Fourth selection count: "
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/fourthSelectionCountTextView" />
+
+        </LinearLayout>
+
+    <com.iust.staf.helper.UI.widgets.MyTextView
+        android:text="Do you want to start studying the sub-field?\n(The results of your exam will be stored anyway)"
+        android:textSize="15dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/questionTextView"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="5dp"/>
+
+        <LinearLayout
+            android:id="@+id/footerLinearLayout"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <com.iust.staf.helper.UI.widgets.MyButton
+                android:text="No, maybe later"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/dontStartSubfieldButton"
+                android:layout_weight="1"/>
+
+            <com.iust.staf.helper.UI.widgets.MyButton
+                android:text="Ok lets start"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/startSubfieldButton"
+                android:layout_weight="1" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+</RelativeLayout>
